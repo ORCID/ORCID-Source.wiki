@@ -4,7 +4,7 @@ This wiki is designed for community contributions, updates and corrections. At t
 
 ## The Code
 
-* [ORCID's open source code](https://github.com/ORCID/ORCID-Source)
+* [ORCID-Source, our open source code](https://github.com/ORCID/ORCID-Source)
 * [Member API code](https://github.com/ORCID/ORCID-Source/tree/master/orcid-api-web)
 * [Public API code](https://github.com/ORCID/ORCID-Source/tree/master/orcid-pub-web)
 * [Open source license](http://orcid.org/open-source-license)

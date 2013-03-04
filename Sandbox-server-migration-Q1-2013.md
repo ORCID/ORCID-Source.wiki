@@ -6,7 +6,7 @@ More information about this change can be found at http://goo.gl/hikDm
 
 ### The new sandbox URLs for API and web front end
 
-* NEW Sandbox website: http://sandbox-1.orcid.org/signin or http://sandbox-1.orcid.org/register (note that you  **must** to include the `/signin` or `/register` URL paths to get to the site)
+* NEW Sandbox website: http://sandbox-1.orcid.org/signin or http://sandbox-1.orcid.org/register (note that you  *must* include the `/signin` or `/register` URL paths to get to the site)
 * NEW Sandbox Public API URI: http://sandbox-1.orcid.org
 * NEW Sandbox Member API URI: http://api.sandbox-1.orcid.org
 

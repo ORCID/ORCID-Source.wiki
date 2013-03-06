@@ -1,3 +1,4 @@
+![ORCID logo](https://lh5.googleusercontent.com/-0dELP2HzkxM/UJrdjlgcCuI/AAAAAAAAAIo/McpGV07_uG0/s144/Orcid_Logo_rgb.png)
 # Welcome to the ORCID-Source wiki!
 
 This wiki is designed for community contributions, updates and corrections. At the moment it mostly represents a bunch of stubs, though we will be expanding it over the next several weeks to include a rich set of documentation, code examples and other information.

@@ -19,6 +19,7 @@ This wiki is designed for community contributions, updates and corrections. At t
 * [API XSD - API message](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources)
 * [API reference documentation & tutorials](https://github.com/ORCID/ORCID-Source/wiki/api)
 * [API users mailing list & forum](https://groups.google.com/forum/?fromgroups#!forum/orcid-api-users)
+* [PRESENTATION: Five Common Member Integrations](http://prezi.com/xdrpzjogxqns/orcid-member-integration-guide/)
 
 ## Open Source Community
 

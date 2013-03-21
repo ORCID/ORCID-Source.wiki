@@ -16,7 +16,7 @@
 
 * [How to register for client credentials](http://support.orcid.org/knowledgebase/articles/116739-register-a-client-application)
 * [Different ways to connect to the ORCID Registry](http://support.orcid.org/knowledgebase/articles/116746-getting-connected-to-the-orcid-registry)
-
+* [PRESENTATION: Five Common Member Integrations](http://prezi.com/xdrpzjogxqns/orcid-member-integration-guide/)
 
 ### Tools for experimenting with the API
 

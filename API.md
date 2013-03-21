@@ -1,5 +1,7 @@
 # API reference documentation & tutorials
 
+Be sure to join our [API Users Mailing List](https://groups.google.com/forum/?fromgroups=#!forum/orcid-api-users)
+
 ## API reference
 *(Soon to be resident on this page!)*
 

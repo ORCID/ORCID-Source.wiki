@@ -11,6 +11,7 @@ This wiki is designed for community contributions, updates and corrections. At t
 * [Open source license](http://orcid.org/open-source-license)
 * [The open source team](https://github.com/ORCID?tab=members)
 * [What we're currently developing](https://trello.com/b/iuJwm8A6)
+* [Release Notes](https://github.com/ORCID/ORCID-Source/blob/master/RELEASE.md)
 
 ## API Documentation
 

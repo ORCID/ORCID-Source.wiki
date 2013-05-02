@@ -12,6 +12,7 @@ This wiki is designed for community contributions, updates and corrections. At t
 * [The open source team](https://github.com/ORCID?tab=members)
 * [What we're currently developing](https://trello.com/b/iuJwm8A6)
 * [Release Notes](https://github.com/ORCID/ORCID-Source/blob/master/RELEASE.md)
+* [Internationalization Resources](https://github.com/ORCID/ORCID-Source/tree/master/orcid-core/src/main/resources/i18n)
 
 ## API Documentation
 

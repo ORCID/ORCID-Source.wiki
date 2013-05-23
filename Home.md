@@ -28,3 +28,7 @@ This wiki is designed for community contributions, updates and corrections. At t
 * [About ORCID's technical and open source communities](http://orcid.org/about/community/orcid-technical-community)
 * [Technical community mailing list & forum](https://groups.google.com/forum/?fromgroups#!forum/orcid-technical-community)
 * [Upcoming events & meetings](http://orcid.org/about/events)
+
+## Implementation-Specific Information
+
+* [ORCID iDs in the Cadmus Input Metadata DTD]()

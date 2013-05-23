@@ -70,12 +70,23 @@ EXAMPLE RESPONSE (XML)
 
 | Element Name | Description |
 |--------------|-------------|
-| orcid-works | a list of `<orcid-work>` elements. See [orcid work SECTION](#orcid_work) below |
+| creation-method | TBE |
+| completion-date | TBE |
+| submission-date | TBE |
+| last-modified-date | TBE |
+| claimed | TBE |
 
 EXAMPLE RESPONSE (XML)
 
 ```xml
-
+<orcid-history>
+    <creation-method>website</creation-method>
+    <completion-date>2012-09-28T18:19:16.615Z</completion-date>
+    <submission-date>2012-09-28T17:19:08.336Z</submission-date>
+    <last-modified-date>2013-04-10T14:43:50.672Z</last-modified-date>
+    <claimed>true</claimed>
+</orcid-history>
+```
 
 *Attributes - ORCID Activities* <a id="orcid_activities"></a>
 
@@ -157,7 +168,7 @@ External Identifier <a id="external_id"></a>
 
 | Element Name | Description |
 |--------------|-------------|
-|| orcid : **to be deprecated**| ignore this field. It will be deprecated at some point. Note that this is the iD of the ORCID Record holder. This field is redundant and will eventually be removed. Please do not use. |
+| orcid : **to be deprecated** | ignore this field. It will be deprecated at some point. Note that this is the iD of the ORCID Record holder. This field is redundant and will eventually be removed. Please do not use. |
 | external-id-orcid : **ORCID iD** | The client iD of the organization providing the external ID |
 | external-id-common-name : **text** | The human-readable name of the organization or system providing the external identifier |
 | external-id-reference : **text** | the number or other identifier that is used by the external system to indentify the ORCID Record holder |

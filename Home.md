@@ -31,4 +31,4 @@ This wiki is designed for community contributions, updates and corrections. At t
 
 ## Implementation-Specific Information
 
-* [ORCID iDs in the Cadmus Input Metadata DTD]()
+* [ORCID iDs in the Cadmus Input Metadata DTD](https://github.com/ORCID/ORCID-Source/wiki/ORCID-iDs-in-DTD)

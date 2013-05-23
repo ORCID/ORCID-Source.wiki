@@ -1,7 +1,5 @@
 # ORCID iDs in the Cadmus Input Metadata DTD
 
-## Introduction
-
 ORCID iDs have been integrated into the Cadmus DTD.
 
 ## JATS Version 1.0 DTD
@@ -16,6 +14,8 @@ SOURCE: [http://jats.nlm.nih.gov/publishing/tag-library/1.0/index.html?elem=cont
 
 
 ## NLM 2.3 and NLM 3.0
+
+*Sample XML:*
 
 	<contrib>
 		<contrib-id contrib-id-type="orcid">http://orcid.org/1792-3336-9172-961X</contrib-id>

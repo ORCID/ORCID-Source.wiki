@@ -8,18 +8,21 @@ SOURCE: [http://jats.nlm.nih.gov/publishing/tag-library/1.0/index.html?elem=cont
 
 *Sample XML:*
 
-	<contrib>
-		<contrib-id contrib-id-type="orcid">http://orcid.org/1792-3336-9172-961X</contrib-id>
-	</contrib>
-
+```xml
+<contrib>
+	<contrib-id contrib-id-type="orcid">http://orcid.org/1792-3336-9172-961X</contrib-id>
+</contrib>
+```
 
 ## NLM 2.3 and NLM 3.0
 
 *Sample XML:*
 
-	<contrib>
-		<contrib-id contrib-id-type="orcid">http://orcid.org/1792-3336-9172-961X</contrib-id>
-	</contrib>
+```xml
+<contrib>
+	<contrib-id contrib-id-type="orcid">http://orcid.org/1792-3336-9172-961X</contrib-id>
+</contrib>
+```
 
 ## PubMed E-Utility 2013 DTD
 
@@ -27,10 +30,11 @@ SOURCE: [http://orcid.org/content/orcid-ids-and-nlm-dtd-how-does-it-work](http:/
 
 *Sample XML:*
 
-	<Author ValidYN="Y">
-		<LastName>Smith</LastName>
-		<ForeName>John</ForeName>
-		<Initials>A</Initials>
-		<Identifier Source=”ORCID”>55555555555555</Identifier>
-	</Author>
-
+```xml
+<author ValidYN="Y">
+	<lastName>Smith</lastName>
+	<foreName>John</foreName>
+	<initials>A</initials>
+	<identifier Source=”ORCID”>55555555555555</identifier>
+</author>
+```

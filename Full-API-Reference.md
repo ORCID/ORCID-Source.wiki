@@ -41,7 +41,7 @@ ORCID records are generally contain all of the information stored within the ORC
 *Attributes - ORCID Record* <a id="orcid_record"></a>
 
 | Element Name | Description |
-------------------------------
+|--------------|-------------|
 | orcid | [being deprecated - do not use] |
 | orcid-id | ORCID iD in URI format |
 | orcid-history | See the [orcid history element](#orcid_history) below |
@@ -69,7 +69,7 @@ EXAMPLE RESPONSE (XML)
 *Attributes - ORCID History* <a id="orcid_history"></a>
 
 | Element Name | Description |
-------------------------------
+|--------------|-------------|
 | orcid-works | a list of `<orcid-work>` elements. See [orcid work SECTION](#orcid_work) below |
 
 EXAMPLE RESPONSE (XML)
@@ -80,8 +80,8 @@ EXAMPLE RESPONSE (XML)
 *Attributes - ORCID Activities* <a id="orcid_activities"></a>
 
 | Element Name | Description |
-------------------------------
-| orcid-works | a list of `<orcid-work>` elements. See [orcid work SECTION](#orcid_work) below |
+|--------------|-------------|
+|| orcid-works | a list of `<orcid-work>` elements. See [orcid work SECTION](#orcid_work) below |
 
 
 ---
@@ -91,8 +91,8 @@ ORCID Bio <a id="orcid_bio"></a>
 *Attributes = ORCID Bio*
 
 | Element Name | Description |
-------------------------------
-| personal-details : **hash** | name information about the person. See [personal details element](#personal_details) below |
+|--------------|-------------|
+|| personal-details : **hash** | name information about the person. See [personal details element](#personal_details) below |
 | contact-details : **hash** | contains one element, the `<address>` field, which contains one element, the `<country>` field. The value of the `<country>` field must be present in the list of two-letter country codes present in the [ISO 3166 standard](http://www.iso.org/iso/country_codes) |
 | keywords : **list** | a list of `<keyword>` elements (text elements describing the ORCID Record holder's work). NOTE: in the user interface, these keywords are separated by a semicolon |
 | external-identifiers | **hash** | names, numbers and links to other systems that contain related infromation about the ORCID Record holder. See [external identifiers](#external_id) below |
@@ -128,8 +128,8 @@ EXAMPLE RESPONSE (XML)
 *Attributes - Personal Details* <a id="personal_details"></a>
 
 | Element Name | Description |
-------------------------------
-| given-names | The first or given name for the ORCID Record holder |
+|--------------|-------------|
+|| given-names | The first or given name for the ORCID Record holder |
 | family-name | The last or family name for the ORCID Record holder |
 | cretid-name | The name under which the ORCID Record holder normally publishes |
 | other-names | a list of `<other-names>` elements, which are other names by which the ORCID Record holder goes by |
@@ -156,8 +156,8 @@ External Identifier <a id="external_id"></a>
 *Attributes = ORCID Bio*
 
 | Element Name | Description |
-------------------------------
-| orcid : **to be deprecated**| ignore this field. It will be deprecated at some point. Note that this is the iD of the ORCID Record holder. This field is redundant and will eventually be removed. Please do not use. |
+|--------------|-------------|
+|| orcid : **to be deprecated**| ignore this field. It will be deprecated at some point. Note that this is the iD of the ORCID Record holder. This field is redundant and will eventually be removed. Please do not use. |
 | external-id-orcid : **ORCID iD** | The client iD of the organization providing the external ID |
 | external-id-common-name : **text** | The human-readable name of the organization or system providing the external identifier |
 | external-id-reference : **text** | the number or other identifier that is used by the external system to indentify the ORCID Record holder |

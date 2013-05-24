@@ -69,13 +69,29 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
 *DEFINITION*
 
+GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
+
 *EXAMPLE REQUEST*
 
-*EXAMPLE DATA*
+Get Authorization
+
+```
+http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061&response_type=code&scope=/orcid-profile/read-limited&redirect_uri=https://developers.google.com/oauthplayground
+```
+
+Exchange code for a token
+
+```
+curl -i -L -H 'Accept: application/json' --data 'client_id=0000-0003-2736-8061&client_secret=5f63d1c5-3f08-4fa5-b066-fd985ffd0df7&grant_type=authorization_code&code=Q70Y3A&redirect_uri=https://developers.google.com/oauthplayground' 'http://api.sandbox-1.orcid.org/oauth/token'
+```
 
 *EXAMPLE RESPONSE*
 
-*VERIFICATION RESPONSES*
+```
+HTTP/1.1 200 OK
+...
+{"access_token":"f6d49570-c048-45a9-951f-a81ebb1fa543","token_type":"bearer","refresh_token":"0ec23a6d-25b0-49f9-9b19-9629a7b0e50c","expires_in":631138518,"scope":"/orcid-profile/read-limited","orcid":"0000-0003-1495-7122"}
+```
 
 
 

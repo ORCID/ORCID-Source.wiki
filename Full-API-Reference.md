@@ -69,7 +69,9 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
 *DEFINITION*
 
+```
 GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
+```
 
 *EXAMPLE REQUEST*
 

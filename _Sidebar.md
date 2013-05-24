@@ -1,4 +1,4 @@
-**Full API Documentation**
+**[Full API Documentation](https://github.com/ORCID/ORCID-Source/wiki/full-api-reference)**
 
 * [Libraries](#libraries)
 * [API Endpoints](#api_endpoint_summary)
@@ -26,14 +26,14 @@
 * [External Identifier](#external_id)
 * [ORCID Work](#orcid_work)
 
-**ORCID-Source code**
+<!---**ORCID-Source code**-->
 
 <!---* [[Release Process]]
 * [[Development Lifecycle]] (Proposed)
 * [[Connected Services]]-->
-* Code Release Notes
+<!---* Code Release Notes
 
-**ORCID API Documnetation**
+**ORCID API Documnetation**-->
 
 <!---* [[Server Map]]
 * [[Known Issues]]
@@ -43,11 +43,11 @@
 * [[System Configuration Notes]]
 * [[Puppet Pointers]]
 * [[Rebuilding SOLR Indexes]]-->
-* API User Announcements
+<!---* API User Announcements
 
 **Open Source & API Community**
 
-* Connecting to the Community
+* Connecting to the Community-->
 
 <!---* [Setting up OAuth Clients]]
 * [[Schema updates process|Orcid-Schema-Updates-Process]]

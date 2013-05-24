@@ -8,8 +8,10 @@ We enable an extended set of API endpoints for ORCID member organizations. This 
 
 To make the ORCID API as explorable as possible, we provide client credentials for our text (Sandbox) environment as well as our live, production enviornment. Sandbox credentials will only work in the Sandbox test environment and will not affect live production data. 
 
+<a id="libraries"></a>
 ## Libraries
 
+<a id="api_endpoint_summary"></a>
 ## API Endpoints
 
 *LIVE PRODUCTION*: https://api.orcid.org/
@@ -37,6 +39,7 @@ WORKS / PUBLICATION INFO
 
 For search, please refer to the public API documentation: [Performing Searches](http://support.orcid.org/knowledgebase/articles/132354-searching-with-the-public-api)
 
+<a id="authentication"></a>
 ## Authentication
 
 Authentication to the API occurs via OAuth 2.0:
@@ -48,12 +51,14 @@ Authentication to the API occurs via OAuth 2.0:
 
 All API requests to the production MEMBER API (api.orcid.org) must be made over HTTPS. Calls made over plain HTTP will fail. You must authenticate for all requests.
 
+<a id="errors"></a>
 ## Errors
 
+<a id="versioning"></a>
 ## Versioning
 
 ---
-
+<a id="api_endpoints"></a>
 # THE API ENDPOINTS
 
 ---
@@ -220,6 +225,7 @@ _(Also see the [Attributes - Works](#orcid_work).)_
 
 ---
 
+<a id="data_attributes"></a>
 # DATA ATTRIBUTES
 
 ---

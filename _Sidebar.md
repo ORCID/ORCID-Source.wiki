@@ -1,12 +1,12 @@
-**Full API Documentation
+**Full API Documentation**
 
-[Libraries](#libraries)
-[API Endpoints](#api_endpoint_summary)
-[Authentication](#authentication)
-[Errors](#errors)
-[Versioning](#versioning)
+* [Libraries](#libraries)
+* [API Endpoints](#api_endpoint_summary)
+* [Authentication](#authentication)
+* [Errors](#errors)
+* [Versioning](#versioning)
 
-[THE API ENDPOINTS](#api_endpoints)
+**[THE API ENDPOINTS](#api_endpoints)**
 
 * [READ an ORCID Record](#Read_ORCID_Record)
 * [CREATE an ORCID Record](#Create_ORCID_Record)

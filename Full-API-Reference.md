@@ -51,6 +51,50 @@ Authentication to the API occurs via OAuth 2.0:
 
 All API requests to the production MEMBER API (api.orcid.org) must be made over HTTPS. Calls made over plain HTTP will fail. You must authenticate for all requests.
 
+_Step 1: call /oauth/authorize with the required scope for the call-
+
+``` 
+http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
+    &response_type=code
+    &scope=[SCOPE REQUESTED - see the specific API endpoint]
+    &redirect_uri=https://developers.google.com/oauthplayground
+```
+
+_Step 2: receive back an authorization code at the callback URI specified_
+
+```
+https://developers.google.com/oauthplayground/?code=Q70Y3A
+```
+
+_Step 3: exchange authorization code for an access token using /oauth/token_
+
+``` 
+curl -i -L -H 'Accept: application/json' 
+    --data 'client_id=0000-0003-2736-8061
+            &client_secret=5f63d1c5-3f08-4fa5-b066-fd985ffd0df7
+            &grant_type=authorization_code
+            &code=Q70Y3A
+            &redirect_uri=https://developers.google.com/oauthplayground' 
+    'http://api.sandbox-1.orcid.org/oauth/token'
+```
+
+_Step 4: use the access token from the response in one of the API endpoints below_
+
+``` http
+HTTP/1.1 200 OK
+...
+```
+``` json
+{"access_token":"f6d49570-c048-45a9-951f-a81ebb1fa543",
+ "token_type":"bearer",
+ "refresh_token":"0ec23a6d-25b0-49f9-9b19-9629a7b0e50c",
+ "expires_in":631138518,
+ "scope":"/orcid-profile/read-limited",
+ "orcid":"0000-0003-1495-7122"}
+```
+
+
+
 <a id="errors"></a>
 ## Errors
 
@@ -69,45 +113,35 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
 *DEFINITION*
 
-``` http
+``` 
 GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
 ```
 
 *EXAMPLE REQUEST*
 
-Get Authorization
+Before making the request you will need to obtain an access token using the [Authentication process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-profile/read-limited`
 
-``` http
-http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
-    &response_type=code
-    &scope=/orcid-profile/read-limited
-    &redirect_uri=https://developers.google.com/oauthplayground
+_The request_
+
+```
+curl -L -i -H 'Content-Type: application/vdn.orcid+xml' 
+	-H 'Authorization: Bearer f6d49570-c048-45a9-951f-a81ebb1fa543' 
+	-X GET 'http://api.sandbox-1.orcid.org/0000-0003-1495-7122/orcid-profile'  	
 ```
 
-Exchange code for a token
-
-``` http
-curl -i -L -H 'Accept: application/json' 
-    --data 'client_id=0000-0003-2736-8061
-            &client_secret=5f63d1c5-3f08-4fa5-b066-fd985ffd0df7
-            &grant_type=authorization_code
-            &code=Q70Y3A
-            &redirect_uri=https://developers.google.com/oauthplayground' 
-    'http://api.sandbox-1.orcid.org/oauth/token'
-```
 
 *EXAMPLE RESPONSE*
 
 ``` http
 HTTP/1.1 200 OK
 ...
-{"access_token":"f6d49570-c048-45a9-951f-a81ebb1fa543",
- "token_type":"bearer",
- "refresh_token":"0ec23a6d-25b0-49f9-9b19-9629a7b0e50c",
- "expires_in":631138518,
- "scope":"/orcid-profile/read-limited",
- "orcid":"0000-0003-1495-7122"}
+<!--?xml version="1.0" encoding="UTF-8" standalone="yes"?-->
+<orcid-message xmlns="http://www.orcid.org/ns/orcid">
+...
+</orcid-message> 
 ```
+
+The ORCID Message returned will be in the format of the [ORCID Record](#orcid_record)
 
 
 

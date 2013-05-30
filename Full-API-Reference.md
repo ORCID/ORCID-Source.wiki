@@ -69,7 +69,7 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
 *DEFINITION*
 
-```
+``` http
 GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
 ```
 
@@ -77,7 +77,7 @@ GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
 
 Get Authorization
 
-```
+``` http
 http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
     &response_type=code
     &scope=/orcid-profile/read-limited
@@ -86,7 +86,7 @@ http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
 
 Exchange code for a token
 
-```
+``` http
 curl -i -L -H 'Accept: application/json' 
     --data 'client_id=0000-0003-2736-8061
             &client_secret=5f63d1c5-3f08-4fa5-b066-fd985ffd0df7
@@ -98,7 +98,7 @@ curl -i -L -H 'Accept: application/json'
 
 *EXAMPLE RESPONSE*
 
-```
+``` http
 HTTP/1.1 200 OK
 ...
 {"access_token":"f6d49570-c048-45a9-951f-a81ebb1fa543",

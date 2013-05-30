@@ -6,23 +6,34 @@
 * [Errors](#errors)
 * [Versioning](#versioning)
 
-**[THE API ENDPOINTS](#api_endpoints)**
+**THE API ENDPOINTS**
 
-* [READ an ORCID Record](#Read_ORCID_Record)
-* [CREATE an ORCID Record](#Create_ORCID_Record)
-* [READ Biographical Information](#Read_Bio_Info)
-* [UPDATE Biographical Informatio](#Update_Bio_Info)
-* [READ the List of External Identifiers](#Read_Ext_ID)
-* [UPDATE the List of External Identifiers](#Update_Ext_ID)
-* [ADD a New External Identifier](#Add_Ext_ID)
-* [READ the List of Works](#Read_Works)
-* [UPDATE the List of Works](#Update_Works)
-* [ADD a New Work](#Add_Works)
+ORCID Record
 
-[DATA ATTRIBUTES](#data_attributes)
+* [READ](#Read_ORCID_Record) an ORCID Record
+* [CREATE](#Create_ORCID_Record) an ORCID Record
+
+Biograhical Information
+
+* [READ](#Read_Bio_Info) Biographical Information
+* [UPDATE](#Update_Bio_Info) Biographical Information
+
+External Identifiers 
+
+* [READ](#Read_Ext_ID) the List of External Identifiers
+* [UPDATE](#Update_Ext_ID) the List of External IDs
+* [ADD](#Add_Ext_ID) a New External Identifier
+
+ORCID Works
+
+* [READ](#Read_Works) the List of Works
+* [UPDATE](#Update_Works) the List of Works
+* [ADD](#Add_Works) a New Work
+
+**DATA ATTRIBUTES**
 
 * [ORCID Record](#orcid_record)
-* [ORCID Bio](#orcid_bio)
+* [Biographical Information](#orcid_bio)
 * [External Identifier](#external_id)
 * [ORCID Work](#orcid_work)
 

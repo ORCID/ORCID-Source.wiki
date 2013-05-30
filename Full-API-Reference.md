@@ -51,7 +51,7 @@ Authentication to the API occurs via OAuth 2.0:
 
 All API requests to the production MEMBER API (api.orcid.org) must be made over HTTPS. Calls made over plain HTTP will fail. You must authenticate for all requests.
 
-_Step 1: call /oauth/authorize with the required scope for the call_
+_**Step 1: call /oauth/authorize with the required scope for the call**_
 
 ``` 
 http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
@@ -60,13 +60,13 @@ http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
     &redirect_uri=https://developers.google.com/oauthplayground
 ```
 
-_Step 2: receive back an authorization code at the callback URI specified_
+_**Step 2: receive back an authorization code at the callback URI specified**_
 
 ```
 https://developers.google.com/oauthplayground/?code=Q70Y3A
 ```
 
-_Step 3: exchange authorization code for an access token using /oauth/token_
+_**Step 3: exchange authorization code for an access token using /oauth/token**_
 
 ``` 
 curl -i -L -H 'Accept: application/json' 
@@ -78,7 +78,7 @@ curl -i -L -H 'Accept: application/json'
     'http://api.sandbox-1.orcid.org/oauth/token'
 ```
 
-_Step 4: use the access token from the response in one of the API endpoints below_
+_**Step 4: use the access token from the response in one of the API endpoints below**_
 
 ``` http
 HTTP/1.1 200 OK
@@ -101,7 +101,7 @@ HTTP/1.1 200 OK
 <a id="versioning"></a>
 ## Versioning
 
----
+
 <a id="api_endpoints"></a>
 # THE API ENDPOINTS
 
@@ -118,7 +118,7 @@ GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
 
 _**EXAMPLE REQUEST**_
 
-Before making the request you will need to obtain an access token using the [Authentication process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-profile/read-limited`
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-profile/read-limited`
 
 ```
 curl -L -i -H 'Content-Type: application/vdn.orcid+xml' 
@@ -149,6 +149,8 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
 *EXAMPLE REQUEST*
 
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-profile/create`
+
 *EXAMPLE DATA*
 
 *EXAMPLE RESPONSE*
@@ -161,82 +163,92 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
 _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-bio/read-limited`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
----
-**UPDATE Biographical Information** <a id="Update_Bio_Info"></a>
----
+<a id="Update_Bio_Info"></a>
+## UPDATE Biographical Information
+
 
 _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
----
-**READ the List of External Identifiers**  <a id="Read_Ext_ID"></a>
----
+<a id="Read_Ext_ID"></a>
+## READ the List of External Identifiers
+
 
 _(Also see the [Attributes - External Identifier](#external_id).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
----
-**UPDATE the List of External Identifiers**  <a id="Update_Ext_ID"></a>
----
+<a id="Update_Ext_ID"></a>
+##UPDATE the List of External Identifiers
+
 
 _(Also see the [Attributes - External Identifier](#external_id).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
-
-**ADD a New External Identifier**  <a id="Add_Ext_ID"></a>
+<a id="Add_Ext_ID"></a>
+## ADD a New External Identifier
 
 _(Also see the [Attributes - External Identifier](#external_id).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
 
@@ -244,15 +256,17 @@ _(Also see the [Attributes - External Identifier](#external_id).)_
 
 _(Also see the [Attributes - Works](#orcid_work).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
 
@@ -260,15 +274,17 @@ _(Also see the [Attributes - Works](#orcid_work).)_
 
 _(Also see the [Attributes - Works](#orcid_work).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
 
@@ -276,24 +292,26 @@ _(Also see the [Attributes - Works](#orcid_work).)_
 
 _(Also see the [Attributes - Works](#orcid_work).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
-*EXAMPLE DATA*
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE DATA**_
 
-*VERIFICATION RESPONSES*
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
 
 
 
----
+
 
 <a id="data_attributes"></a>
 # DATA ATTRIBUTES
 
----
+
 
 ## ORCID Records
 

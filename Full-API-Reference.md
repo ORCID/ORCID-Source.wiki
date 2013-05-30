@@ -51,7 +51,7 @@ Authentication to the API occurs via OAuth 2.0:
 
 All API requests to the production MEMBER API (api.orcid.org) must be made over HTTPS. Calls made over plain HTTP will fail. You must authenticate for all requests.
 
-_Step 1: call /oauth/authorize with the required scope for the call-
+_Step 1: call /oauth/authorize with the required scope for the call_
 
 ``` 
 http://sandbox-1.orcid.org/oauth/authorize?client_id=0000-0003-2736-8061
@@ -105,9 +105,10 @@ HTTP/1.1 200 OK
 <a id="api_endpoints"></a>
 # THE API ENDPOINTS
 
----
 
-**READ an ORCID Record** <a id="Read_ORCID_Record"></a>
+## READ an ORCID Record <a id="Read_ORCID_Record"></a>
+
+---
 
 _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
@@ -120,8 +121,6 @@ GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
 *EXAMPLE REQUEST*
 
 Before making the request you will need to obtain an access token using the [Authentication process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-profile/read-limited`
-
-_The request_
 
 ```
 curl -L -i -H 'Content-Type: application/vdn.orcid+xml' 
@@ -144,8 +143,9 @@ HTTP/1.1 200 OK
 The ORCID Message returned will be in the format of the [ORCID Record](#orcid_record)
 
 
-
+---
 **CREATE an ORCID Record** <a id="Create_ORCID_Record"></a>
+---
 
 _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
@@ -160,8 +160,9 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 *VERIFICATION RESPONSES*
 
 
-
+---
 **READ Biographical Information** <a id="Read_Bio_Info"></a>
+---
 
 _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 
@@ -176,8 +177,9 @@ _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 *VERIFICATION RESPONSES*
 
 
-
+---
 **UPDATE Biographical Information** <a id="Update_Bio_Info"></a>
+---
 
 _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 
@@ -192,8 +194,9 @@ _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 *VERIFICATION RESPONSES*
 
 
-
+---
 **READ the List of External Identifiers**  <a id="Read_Ext_ID"></a>
+---
 
 _(Also see the [Attributes - External Identifier](#external_id).)_
 
@@ -208,8 +211,9 @@ _(Also see the [Attributes - External Identifier](#external_id).)_
 *VERIFICATION RESPONSES*
 
 
-
+---
 **UPDATE the List of External Identifiers**  <a id="Update_Ext_ID"></a>
+---
 
 _(Also see the [Attributes - External Identifier](#external_id).)_
 

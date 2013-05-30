@@ -105,20 +105,18 @@ HTTP/1.1 200 OK
 <a id="api_endpoints"></a>
 # THE API ENDPOINTS
 
-
-## READ an ORCID Record <a id="Read_ORCID_Record"></a>
-
----
+<a id="Read_ORCID_Record"></a>
+## READ an ORCID Record
 
 _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
-*DEFINITION*
+_**DEFINITION**_
 
 ``` 
 GET https://api.orcid.org/0000-0003-3188-6273/orcid-profile
 ```
 
-*EXAMPLE REQUEST*
+_**EXAMPLE REQUEST**_
 
 Before making the request you will need to obtain an access token using the [Authentication process](#authentication) described above, requesting the following scope in your /authorize request: `scope=/orcid-profile/read-limited`
 
@@ -129,7 +127,7 @@ curl -L -i -H 'Content-Type: application/vdn.orcid+xml'
 ```
 
 
-*EXAMPLE RESPONSE*
+_**EXAMPLE RESPONSE**_
 
 ``` http
 HTTP/1.1 200 OK
@@ -142,10 +140,8 @@ HTTP/1.1 200 OK
 
 The ORCID Message returned will be in the format of the [ORCID Record](#orcid_record)
 
-
----
-**CREATE an ORCID Record** <a id="Create_ORCID_Record"></a>
----
+<a id="Create_ORCID_Record"></a>
+## CREATE an ORCID Record
 
 _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 
@@ -160,9 +156,8 @@ _(Also see the [Attributes - ORCID Record](#orcid_record).)_
 *VERIFICATION RESPONSES*
 
 
----
-**READ Biographical Information** <a id="Read_Bio_Info"></a>
----
+<a id="Read_Bio_Info"></a>
+## READ Biographical Information
 
 _(Also see the [Attributes - ORCID Bio](#orcid_bio).)_
 

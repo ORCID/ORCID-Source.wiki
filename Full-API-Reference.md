@@ -14,7 +14,7 @@ To make the ORCID API as explorable as possible, we provide client credentials f
 <a id="api_endpoint_summary"></a>
 ## API Endpoints
 
-*LIVE PRODUCTION*: https://api.orcid.org/
+*LIVE PRODUCTION*: https://api.orcid.org/    
 *TEST SANDBOX*: http://api.sandbox-1.orcid.org
 
 **Summary of Resource URL Patterns**
@@ -25,11 +25,14 @@ ORCID RECORD
 * /orcid-profile _([CREATE](#Create_ORCID_Record) an ORCID Record. NOTE: This endpoint may only be used by research institutions.)_
 * _Also see the [ORCID Record Attributes](#orcid_record)_
 
-BIOGRAPHICAL INFO
+BIOGRAPHICAL INFORMATION
 
 * /{ORCID iD}/orcid-bio _OR_ /{ORCID iD} _([READ](#Read_Bio_Info) **OR** [UPDATE](#Update_Bio_Info) biographical information)_
+* _Also see the [Biographical Info Attributes](#orcid_bio) 
+
+EXTERNAL IDENTIFIER 
 * /{ORCID iD}/orcid-bio/external-identifiers _([READ](#Read_Ext_ID) **OR** [UPDATE](#Eupdate_Ext_ID) the list of external identifiers, **OR** [ADD](#Add_Ext_ID) a new external identifier)_
-* _Also see the [Biographical Info Attributes](#orcid_bio) and [External Identifier Attributes](#external_id)_
+* _Also see the [External Identifier Attributes](#external_id)_
 
 
 WORKS / PUBLICATION INFO
@@ -251,26 +254,8 @@ _**EXAMPLE RESPONSE**_
 _**VERIFICATION RESPONSES**_
 
 
-
-**READ the List of Works**  <a id="Read_Works"></a>
-
-_(Also see the [Attributes - Works](#orcid_work).)_
-
-_**DEFINITION**_
-
-_**EXAMPLE REQUEST**_
-
-Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
-
-_**EXAMPLE DATA**_
-
-_**EXAMPLE RESPONSE**_
-
-_**VERIFICATION RESPONSES**_
-
-
-
-**UPDATE the List of Works** <a id="Update_Works"></a>
+<a id="Read_Works"></a>
+## READ the List of Works 
 
 _(Also see the [Attributes - Works](#orcid_work).)_
 
@@ -287,8 +272,26 @@ _**EXAMPLE RESPONSE**_
 _**VERIFICATION RESPONSES**_
 
 
+<a id="Update_Works"></a>
+## UPDATE the List of Works
 
-**ADD a New Work** <a id="Add_Works"></a>
+_(Also see the [Attributes - Works](#orcid_work).)_
+
+_**DEFINITION**_
+
+_**EXAMPLE REQUEST**_
+
+Before making the request you will need to obtain an **access token** and the user's **ORCID iD** using the [Authentication Process](#authentication) described above, requesting the following scope in your /authorize request: `scope=`
+
+_**EXAMPLE DATA**_
+
+_**EXAMPLE RESPONSE**_
+
+_**VERIFICATION RESPONSES**_
+
+
+<a id="Add_Works"></a>
+## ADD a New Work
 
 _(Also see the [Attributes - Works](#orcid_work).)_
 

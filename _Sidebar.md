@@ -8,23 +8,23 @@
 
 **THE API ENDPOINTS**
 
-ORCID Record
+ORCID RECORD
 
 * [READ](#Read_ORCID_Record) an ORCID Record
 * [CREATE](#Create_ORCID_Record) an ORCID Record
 
-Biograhical Information
+BIOGRAPHICAL INFOMRATION
 
 * [READ](#Read_Bio_Info) Biographical Information
 * [UPDATE](#Update_Bio_Info) Biographical Information
 
-External Identifiers 
+EXTERNAL IDENTIFIERS 
 
 * [READ](#Read_Ext_ID) the List of External Identifiers
 * [UPDATE](#Update_Ext_ID) the List of External IDs
 * [ADD](#Add_Ext_ID) a New External Identifier
 
-ORCID Works
+ORCID WORKS
 
 * [READ](#Read_Works) the List of Works
 * [UPDATE](#Update_Works) the List of Works

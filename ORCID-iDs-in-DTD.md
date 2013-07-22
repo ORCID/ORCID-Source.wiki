@@ -4,6 +4,20 @@
 
 ORCID iDs have been integrated into the Cadmus DTD.
 
+*Sample XML:*
+
+```xml
+  <corrinfo>
+    <corresponding-author-salutation>Dr.</corresponding-author-salutation>
+    <corresponding-author-firstname>John</corresponding-author-firstname>
+    <corresponding-author-middlename>Doe</corresponding-author-middlename>
+...
+    <person-id type="orcid">http://orcid.org/0000-0001-8025-6379</person-id>
+  </corrinfo>
+```
+
+The new  person-id element &lt;person-id type="orcid"&gt;0000-0001-8025-6379&lt;/person-id&gt;  can appear &lt;corrinfo&gt;, &lt;first-author&gt; or &lt;other-author&gt; groups.
+
 ## JATS Version 1.0 DTD
 
 SOURCE: [http://jats.nlm.nih.gov/publishing/tag-library/1.0/index.html?elem=contrib-id](http://jats.nlm.nih.gov/publishing/tag-library/1.0/index.html?elem=contrib-id)

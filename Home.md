@@ -22,6 +22,7 @@ This wiki is designed for community contributions, updates and corrections. At t
 * [API reference documentation & tutorials](https://github.com/ORCID/ORCID-Source/wiki/api)
 * [API users mailing list & forum](https://groups.google.com/forum/?fromgroups#!forum/orcid-api-users)
 * [PRESENTATION: Five Common Member Integrations](http://prezi.com/xdrpzjogxqns/orcid-member-integration-guide/)
+* [Localization Reference](https://github.com/ORCID/ORCID-Source/tree/master/orcid-core/src/main/resources/i18n)
 
 ## Open Source Community
 
